@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViewSync | 대한민국 TV 시청률 순위</title>
+    <meta name="description" content="실시간 대한민국 최고 TV 프로그램 시청률 순위 제공 사이트">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">📺</span> <span class="logo-text">View<span class="highlight">Sync</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">홈</a></li>
+            <li><a href="#rankings">종합 순위</a></li>
+            <li><a href="#trends">급상승</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-bg" id="heroBg" style="background-image: url('hero_bg.png');"></div>
+        <div class="hero-content">
+            <h1>오늘의 <span>TV 트렌드</span>를<br>한눈에.</h1>
+            <p>대한민국에서 가장 사랑받는 프로그램들의 주간 실시간 시청률을 확인하세요.</p>
+            <button class="cta-button" onclick="document.getElementById('rankings').scrollIntoView({behavior:'smooth'})">순위 보기</button>
+        </div>
+        <div class="hero-fade"></div>
+    </header>
+
+    <main class="container">
+        <section id="rankings" class="glass-panel">
+            <div class="section-header">
+                <h2>🏆 주간 종합 시청률 Top 10</h2>
+                <div class="category-tabs">
+                    <button class="tab active" data-filter="all">전체</button>
+                    <button class="tab" data-filter="drama">드라마</button>
+                    <button class="tab" data-filter="variety">예능</button>
+                    <button class="tab" data-filter="news">교양/뉴스</button>
+                </div>
+            </div>
+            
+            <div class="rankings-list" id="rankingsList">
+                <!-- Data injected by JS -->
+            </div>
+        </section>
+
+        <section id="trends" class="trendy-shows">
+            <h2 class="section-title">🔥 급상승 프로그램</h2>
+            <div class="cards-grid" id="trendyCards">
+                <!-- Hover cards injected by JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h3 class="footer-logo">View<span class="highlight">Sync</span></h3>
+            <p>&copy; 2026 ViewSync 대한민국 TV 시청률 분석 플랫폼. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
